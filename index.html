@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politique de confidentialité d'ApiArray / ApiArray privacy policy</title>
+<style>
+body { font-family: system-ui, sans-serif; max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #2b2116; }
+h1 { font-size: 1.6rem; } h2 { font-size: 1.15rem; margin-top: 1.8rem; }
+nav { margin-bottom: 1.5rem; } hr { margin: 3rem 0; }
+mark { background: #ffe08a; }
+</style>
+</head>
+<body>
+<nav><a href="#fr">Français</a> · <a href="#en">English</a></nav>
+<section lang="fr" id="fr">
+<h1>Politique de confidentialité d'ApiArray</h1>
+<p>Dernière mise à jour : 11 décembre 2026</p>
+<p><strong>Éditeur :</strong> Yves Vallée, développeur individuel<br><strong>Contact pour toute question sur la vie privée :</strong> contact@green-engine.eu</p>
+<p>ApiArray (« l'application ») est un registre d'élevage apicole pour Android. Cette politique explique ce que l'application fait des données. En résumé : vos données restent sur votre téléphone ; l'éditeur n'a pas de serveur, pas de compte utilisateur, ne reçoit aucune de vos données, et l'application ne contient ni publicité ni outil de mesure d'audience ou de suivi.</p>
+<h2>1. Données enregistrées sur votre téléphone</h2>
+<p>Vous saisissez ou dictez vos ruchers, ruches, reines, visites, traitements (produit, référence d'ordonnance, délai d'attente), hausses, récoltes, notes, élevages, rappels, ainsi que des photos et vidéos. Vous pouvez aussi renseigner, si vous le souhaitez, l'identité de l'exploitant pour le registre : nom, adresse, téléphone, numéro d'exploitation, SIRET, association, vétérinaire, agent sanitaire. Ces informations sont facultatives.</p>
+<p>Tout cela est stocké dans l'espace privé de l'application sur votre téléphone (base de données, fichiers et préférences). L'application n'y accède que pour fonctionner. L'éditeur ne peut ni les lire ni les récupérer. Les sauvegardes automatiques d'Android sont désactivées pour l'application. Désinstaller l'application efface ces données du téléphone ; l'application propose aussi de supprimer chaque élément.</p>
+<p>L'application ne demande pas votre position, vos contacts ni votre compte Google, et ne crée pas de compte.</p>
+<h2>2. Micro et dictée vocale</h2>
+<p>Lorsque vous ouvrez la dictée, l'application demande l'autorisation d'utiliser le micro, et seulement alors. L'application n'enregistre pas le son : elle demande à la reconnaissance vocale d'Android de transcrire ce que vous dites et ne reçoit que le texte. Ce texte est conservé dans la visite concernée pour que vous puissiez le corriger.</p>
+<p>La transcription est réalisée par le service de reconnaissance vocale de votre téléphone, pas par l'éditeur. L'application demande un traitement hors connexion en priorité. Si la langue n'est pas installée hors connexion sur votre téléphone, l'application demande alors une reconnaissance en ligne, et le son est alors envoyé par le service vocal de votre téléphone (le plus souvent celui de Google) à ses serveurs, selon sa propre politique de confidentialité. Pour que la dictée reste entièrement sur le téléphone, installez la langue hors connexion dans les réglages Android. L'écran de dictée indique quand la reconnaissance en ligne est utilisée.</p>
+<p>Le texte transcrit est ensuite analysé sur le téléphone, sans envoi.</p>
+<h2>3. Photos et vidéos</h2>
+<p>Les photos et vidéos sont prises avec l'application appareil photo de votre téléphone, puis rangées dans l'espace privé d'ApiArray. L'application ne demande pas d'autorisation d'accès à l'appareil photo. Elles ne sont envoyées nulle part, sauf si vous activez la sauvegarde cloud (section 4) ou si vous les exportez vous-même (section 6).</p>
+<h2>4. Sauvegarde cloud (facultative, désactivée par défaut)</h2>
+<p>Si, et seulement si, vous l'activez dans le menu Sauvegarde cloud, l'application copie votre registre (un fichier Excel contenant toutes vos données, y compris l'identité de l'exploitant si vous l'avez saisie) et vos photos et vidéos vers la destination que vous choisissez :</p>
+<ul><li><strong>un serveur WebDAV</strong> (Nextcloud, ownCloud ou autre), dont vous donnez l'adresse https, l'identifiant et un mot de passe d'application. Les données vont directement de votre téléphone à votre serveur, par une connexion chiffrée (https). Le mot de passe est conservé chiffré sur le téléphone, avec une clé qui ne quitte pas le coffre de clés d'Android ;</li><li><strong>un dossier</strong> choisi dans le sélecteur de fichiers d'Android. L'application d'un autre fournisseur (Google Drive, Dropbox, OneDrive…) qui gère ce dossier peut ensuite synchroniser son contenu, selon sa propre politique de confidentialité.</li></ul>
+<p>L'éditeur n'est pas intermédiaire : il ne reçoit rien et n'a accès à aucune de ces copies. Le fournisseur ou le serveur que vous choisissez est responsable de ce qu'il en fait. Vous pouvez désactiver la sauvegarde à tout moment ; les copies déjà envoyées se suppriment depuis votre cloud, pas depuis l'application.</p>
+<h2>5. Téléchargement facultatif d'un modèle d'intelligence artificielle</h2>
+<p>L'application propose en option une lecture de la dictée par un modèle d'intelligence artificielle qui s'exécute entièrement sur votre téléphone. Le fichier du modèle (de 614 Mo à 1,6 Go) n'est téléchargé que si vous touchez le bouton de téléchargement, depuis le site huggingface.co. Lors de ce téléchargement, ce site voit, comme tout site web, votre adresse IP et les informations techniques d'une requête web ; l'application ne lui envoie aucune de vos données. Vous pouvez aussi choisir un fichier déjà présent sur le téléphone. Une fois le modèle installé, la lecture se fait sans réseau et vos mots ne quittent pas le téléphone. Vous pouvez supprimer le modèle dans les réglages.</p>
+<h2>6. Export et import</h2>
+<p>Les fonctions Export et Import écrivent ou lisent un fichier à l'endroit que vous choisissez avec le sélecteur de fichiers d'Android. Ce que vous faites ensuite de ce fichier (courriel, cloud) relève de vous.</p>
+<h2>7. Ce que l'application ne fait pas</h2>
+<p>Pas de publicité, pas d'analyse d'audience, pas de rapport de plantage envoyé, pas de traceur, pas d'identifiant publicitaire, pas de compte, pas de vente ni de partage de données. Les seuls accès au réseau de l'application sont ceux des sections 4 (si vous l'activez), 5 (si vous téléchargez un modèle) et, selon votre téléphone, de la reconnaissance vocale (section 2).</p>
+<h2>8. Conservation, suppression et vos droits</h2>
+<p>Les données restent sur votre téléphone tant que vous ne les supprimez pas ou ne désinstallez pas l'application. L'éditeur ne détenant aucune de vos données, il n'a rien à effacer ou à corriger de son côté ; vos droits d'accès, de rectification et de suppression s'exercent directement dans l'application et chez le fournisseur du cloud que vous avez choisi. Pour toute question : contact@green-engine.eu.</p>
+<h2>9. Enfants</h2>
+<p>L'application s'adresse aux apiculteurs adultes et n'est pas destinée aux enfants.</p>
+<h2>10. Modifications</h2>
+<p>Toute modification de cette politique sera publiée à la même adresse avec une nouvelle date.</p>
+</section>
+<hr>
+<section lang="en" id="en">
+<h1>ApiArray privacy policy</h1>
+<p>Last updated: 11 December 2026</p>
+<p><strong>Publisher:</strong> Yves Vallée, individual developer<br><strong>Privacy contact:</strong> contact@green-engine.eu</p>
+<p>ApiArray ("the app") is a beekeeping logbook for Android. This policy explains what the app does with data. In short: your data stay on your phone; the publisher has no server and no user accounts, receives none of your data, and the app contains no advertising and no analytics or tracking tools.</p>
+<h2>1. Data stored on your phone</h2>
+<p>You enter or dictate your apiaries, hives, queens, visits, treatments (product, prescription reference, waiting period), honey supers, harvests, notes, queen rearing, reminders, and photos and videos. You may also enter the holder's details for the register: name, address, phone, holding number, SIRET, association, veterinarian, health advisor. These details are optional.</p>
+<p>All of this is stored in the app's private storage on your phone (database, files and preferences). The publisher cannot read or retrieve it. Android's automatic backup is turned off for the app. Uninstalling the app erases this data from the phone; the app also lets you delete each item.</p>
+<p>The app does not ask for your location, your contacts or your Google account, and does not create an account.</p>
+<h2>2. Microphone and voice dictation</h2>
+<p>When you open dictation, the app asks for microphone permission, and only then. The app does not record sound: it asks Android's speech recognition to transcribe what you say and receives only the text. The text is kept in the visit concerned so that you can correct it.</p>
+<p>The transcription is done by your phone's speech recognition service, not by the publisher. The app asks for offline recognition first. If the language is not installed offline on your phone, the app then asks for online recognition, and the sound is sent by your phone's voice service (usually Google's) to its servers, under that service's own privacy policy. To keep dictation entirely on the phone, install the offline language in Android settings. The dictation screen indicates when online recognition is used.</p>
+<p>The transcribed text is then analysed on the phone, without being sent anywhere.</p>
+<h2>3. Photos and videos</h2>
+<p>Photos and videos are taken with your phone's camera app, then stored in ApiArray's private storage. The app does not request camera permission. They are not sent anywhere unless you turn on cloud backup (section 4) or export them yourself (section 6).</p>
+<h2>4. Cloud backup (optional, off by default)</h2>
+<p>If, and only if, you turn it on in the Cloud backup menu, the app copies your register (an Excel file containing all your data, including the holder's details if you entered them) and your photos and videos to the destination you choose:</p>
+<ul><li><strong>a WebDAV server</strong> (Nextcloud, ownCloud or other), for which you give the https address, user name and an app password. Data go directly from your phone to your server over an encrypted connection (https). The password is stored encrypted on the phone, with a key that never leaves Android's keystore;</li><li><strong>a folder</strong> chosen in Android's file picker. The app of another provider (Google Drive, Dropbox, OneDrive...) that manages that folder may then synchronise its content, under its own privacy policy.</li></ul>
+<p>The publisher is not an intermediary: it receives nothing and has no access to these copies. The provider or server you choose is responsible for what it does with them. You can turn the backup off at any time; copies already sent are deleted from your cloud, not from the app.</p>
+<h2>5. Optional download of an artificial intelligence model</h2>
+<p>The app optionally offers a reading of the dictation by an artificial intelligence model that runs entirely on your phone. The model file (614 MB to 1.6 GB) is downloaded only if you tap the download button, from the website huggingface.co. During this download, that site sees, as any website does, your IP address and the technical details of a web request; the app sends it none of your data. You can also choose a file already on the phone. Once the model is installed, reading works without a network and your words do not leave the phone. You can delete the model in the settings.</p>
+<h2>6. Export and import</h2>
+<p>Export and Import write or read a file at the place you choose with Android's file picker. What you then do with that file (email, cloud) is up to you.</p>
+<h2>7. What the app does not do</h2>
+<p>No advertising, no analytics, no crash reports sent, no tracker, no advertising identifier, no account, no sale or sharing of data. The app's only network accesses are those of sections 4 (if you turn it on), 5 (if you download a model) and, depending on your phone, speech recognition (section 2).</p>
+<h2>8. Retention, deletion and your rights</h2>
+<p>Data stay on your phone until you delete them or uninstall the app. As the publisher holds none of your data, it has nothing to erase or correct on its side; your rights of access, rectification and deletion are exercised directly in the app and with the cloud provider you chose. For any question: contact@green-engine.eu.</p>
+<h2>9. Children</h2>
+<p>The app is intended for adult beekeepers and is not directed at children.</p>
+<h2>10. Changes</h2>
+<p>Any change to this policy will be published at the same address with a new date.</p>
+</section>
+</body>
+</html>
